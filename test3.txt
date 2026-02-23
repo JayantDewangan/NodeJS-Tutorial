@@ -1,0 +1,2 @@
+Hello, I am writing to thi file.
+This is appended text.

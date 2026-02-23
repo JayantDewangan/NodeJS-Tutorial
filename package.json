@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-one-shot",
+  "version": "1.0.0",
+  "description": "Complete Node.js ",
+  "main": "1_0_index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node 2_server.js",
+    "dev": "nodemon --env-file=.env 2_server.js"
+  },
+  "author": "Jayant Dewangan",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "nodemon": "^3.1.11"
+  }
+}
